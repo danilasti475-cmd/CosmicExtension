@@ -1,0 +1,2 @@
+# CosmicExtension
+extension for slimefun
